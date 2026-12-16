@@ -33,10 +33,6 @@
   <button onclick="showMenu('suratKeluar')">
     Surat Keluar
   </button>
-  <button onclick="showMenu('suratSKdanSPTJM')">
-    SK dan SPTJM
-  </button>
-
 </div>
 
 <!-- CONTENT -->
@@ -70,9 +66,7 @@
 
   <!-- SURAT KELUAR -->
   <div id="suratKeluar" class="menu">
-
     <h2>Surat Keluar</h2>
-
     <form action="https://script.google.com/macros/s/AKfycbxO3ITjnZ0-54dzhn9IEC97ECCMipE4MV9M1SIvp0LWefD6td7JIIo6KrnXlr83tXofOA/exec"
       method="POST"
       target="_blank">
@@ -114,8 +108,55 @@
       src="https://docs.google.com/spreadsheets/d/e/2PACX-1vT_vmHpM9Un6-bScX6KIWFe3e5TrY1_fnbyGb2s_cn5UmJfcvBASq0iF7GUvpUl_Z2p7l1jn8fygNIp/pubhtml?gid=0&single=true"
       class="frame">
     </iframe>
-
 </div>
+  
+  <!-- SURAT MASUK -->
+  <div id="suratMasuk" class="menu active">
+
+    <h2>Surat Masuk</h2>
+
+    <form action="https://script.google.com/macros/s/AKfycbyZfpOGW4jauZG1jFq5M95tUxoomuyzHvAG02q0oqpaD1XEFzYhDhnwUviBWwe7jZ8/exec"
+      method="POST"
+      target="_blank">
+
+      <input type="hidden" name="jenis" value="Surat Masuk">
+
+      <input type="text" name="nomor" placeholder="Nomor Surat" required>
+
+      <input type="date" name="tanggal" required>
+
+      <input type="text" name="pengirim" placeholder="Pengirim" required>
+
+      <textarea name="perihal" placeholder="Perihal" required></textarea>
+
+      <input type="text" name="file" placeholder="Link Google Drive / PDF">
+
+      <button type="submit">Simpan</button>
+
+    </form>
+
+    <hr>
+
+    <h3>Data Surat Masuk</h3>
+
+    <input type="text" id="searchMasuk" placeholder="Cari surat masuk..." class="search-box"
+      onkeyup="searchTable('searchMasuk','frameMasuk')">
+
+    <a href="https://docs.google.com/spreadsheets/d/1X7WleZuESHtsTOQZvYGXWGQ0oXBjzF3jItsscfPdADA/edit"
+      target="_blank" class="admin-btn">
+      Edit Data Spreadsheet
+    </a>
+
+    <a href="https://docs.google.com/spreadsheets/d/1X7WleZuESHtsTOQZvYGXWGQ0oXBjzF3jItsscfPdADA/export?format=xlsx"
+      target="_blank" class="download-btn">
+      Download Excel
+    </a>
+
+    <iframe
+      src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSbp6JbKm0WrJbdPyORj2_tTbdP00CIzUU7V3j_jB_uj0AOGgzRDPCtR-66tkiwrlMX8vX4Rd8PtDug/pubhtml?gid=0&single=true"
+      class="frame">
+    </iframe>
+  </div>
 
 <script src="js/script.js"></script>
 
